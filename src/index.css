@@ -1,0 +1,17 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html{scroll-behavior:smooth;background:#0C0C0C;color-scheme:dark}section{scroll-margin-top:4rem}main{overflow-x:clip}
+body{@apply bg-[#0C0C0C] text-slate-300 font-sans;}
+.grad{@apply bg-gradient-to-r from-[#89AACC] to-[#4E85BF] bg-clip-text text-transparent font-display italic pr-2 pb-2;}
+.btn{@apply inline-flex items-center gap-2 rounded-full border border-white/25 px-6 py-3 font-semibold text-white hover:border-violet-400;}
+.fill{@apply bg-gradient-to-r from-violet-600 to-blue-600 border-transparent;}
+.panel{@apply rounded-3xl border border-white/10 bg-[#141418] p-7;}
+.chip{@apply rounded-full border border-white/15 px-3 py-1 text-sm;}
+:focus-visible{outline:2px solid #7dd3fc;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.marquee{animation:none!important}}
+.marquee{animation:slide 24s linear infinite}@keyframes slide{to{transform:translateX(-50%)}}
+.rim{border:2px solid transparent;background:linear-gradient(#17171B,#17171B) padding-box,conic-gradient(from var(--a),#22d3ee,#8b5cf6,#4E85BF,#22d3ee) border-box;animation:rim 6s linear infinite}
+@property --a{syntax:'<angle>';inherits:false;initial-value:0deg}@keyframes rim{to{--a:360deg}}
+@media(prefers-reduced-motion:reduce){.rim{animation:none}}
+body,#root{background:#0C0C0C;min-height:100%}
+.pin-spacer{background:#0C0C0C}
+button.rim{animation:none}
